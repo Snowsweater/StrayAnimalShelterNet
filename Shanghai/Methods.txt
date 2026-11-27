@@ -1,0 +1,3 @@
+Data collection methods: Inquiries were made through social media platforms such as Xiaohongshu, Bilibili, Douyin, and WeChat, which may result in selection bias.
+Data processing: Format: Excel, Filename: Organization Name, First row: Organization Name, Address, Shelter Capacity, Annual Rescue Volume, Stray Animal Density in the Region (Shanghai) (can be estimated), and Funding Source Structure, Second row: Time: Year/Month, Third row: Monthly Operating Costs (If only donation information is available, this data can be used directly). Monthly media view is also added. Because of inability to extract clearer data, we may average some variable over a period in a year.
+ We often use the total area of the station divided by 10m^2 to calculate carrying capacity.
